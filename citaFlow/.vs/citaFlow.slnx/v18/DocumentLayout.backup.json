@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MIS CURSOS\\INFOTEP\\TECNICO EN DISE\u00D1O Y DESARROLLO DE APLICACIONES\\3- PROYECTO\\citaFlow_V1.0\\citaFlow\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E68C157B-0460-47BB-8C64-27D43C34B95F}|Presentacion\\Presentacion.csproj|D:\\MIS CURSOS\\INFOTEP\\TECNICO EN DISE\u00D1O Y DESARROLLO DE APLICACIONES\\3- PROYECTO\\citaFlow_V1.0\\citaFlow\\presentacion\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E68C157B-0460-47BB-8C64-27D43C34B95F}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\MIS CURSOS\\INFOTEP\\TECNICO EN DISE\u00D1O Y DESARROLLO DE APLICACIONES\\3- PROYECTO\\citaFlow_V1.0\\citaFlow\\Presentacion\\frmPrincipal.cs",
+              "RelativeDocumentMoniker": "Presentacion\\frmPrincipal.cs",
+              "ToolTip": "D:\\MIS CURSOS\\INFOTEP\\TECNICO EN DISE\u00D1O Y DESARROLLO DE APLICACIONES\\3- PROYECTO\\citaFlow_V1.0\\citaFlow\\Presentacion\\frmPrincipal.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "Presentacion\\frmPrincipal.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T14:04:30.328Z",
+              "EditorCaption": " [Dise\u00F1o]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

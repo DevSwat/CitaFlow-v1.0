@@ -1,0 +1,15 @@
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net10.0-windows\Negocios.csproj.AssemblyReference.cache
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net10.0-windows\Negocios.GeneratedMSBuildEditorConfig.editorconfig
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net10.0-windows\Negocios.AssemblyInfoInputs.cache
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net10.0-windows\Negocios.AssemblyInfo.cs
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net10.0-windows\Negocios.csproj.CoreCompileInputs.cache
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\bin\Debug\net10.0-windows\Negocios.deps.json
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\bin\Debug\net10.0-windows\Negocios.dll
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\bin\Debug\net10.0-windows\Negocios.pdb
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\bin\Debug\net10.0-windows\Datos.dll
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\bin\Debug\net10.0-windows\Datos.pdb
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net10.0-windows\Negocios.csproj.Up2Date
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net10.0-windows\Negocios.dll
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net10.0-windows\refint\Negocios.dll
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net10.0-windows\Negocios.pdb
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net10.0-windows\ref\Negocios.dll

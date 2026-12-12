@@ -1,0 +1,5 @@
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net4.8-windows\Negocios.csproj.AssemblyReference.cache
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net4.8-windows\Negocios.GeneratedMSBuildEditorConfig.editorconfig
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net4.8-windows\Negocios.AssemblyInfoInputs.cache
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net4.8-windows\Negocios.AssemblyInfo.cs
+D:\MIS CURSOS\INFOTEP\TECNICO EN DISEÑO Y DESARROLLO DE APLICACIONES\3- PROYECTO\citaFlow_V1.0\citaFlow\Negocios\obj\Debug\net4.8-windows\Negocios.csproj.CoreCompileInputs.cache
